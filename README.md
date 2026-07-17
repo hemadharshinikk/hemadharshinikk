@@ -1,41 +1,42 @@
 <!--
 =====================================================================
   GITHUB PROFILE README — Hemadharshini K
+  Theme: Midnight Indigo (deep navy + violet + silver)
   Replace every <<PLACEHOLDER>> below before publishing.
   This file must live in a repo named EXACTLY your GitHub username
-  (e.g. github.com/hemadharshini-k/hemadharshini-k) and be public.
+  (e.g. github.com/hemadharshinikk/hemadharshinikk) and be public.
 =====================================================================
 -->
 
 <div align="center">
 
-<!-- BANNER: replace text params if desired, keep colors for theme consistency -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A2647,50:145DA0,100:2E9CCA&height=200&section=header&text=Hemadharshini%20K&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=AI%20%7C%20Full%20Stack%20%7C%20Data%20Science%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<!-- BANNER -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:05060B,50:1B1F4B,100:6C63FF&height=200&section=header&text=Hemadharshini%20K&fontSize=46&fontColor=F5F5FA&fontAlignY=38&desc=AI%20%7C%20Full%20Stack%20%7C%20Data%20Science%20Engineer&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
 
 <!-- TYPING ANIMATION -->
 <a href="#">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=145DA0&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%7C+Machine+Learning;Full+Stack+Development+(MERN);Data+Science+%7C+Cloud+Computing;Building+products+that+solve+real+problems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=650&lines=Artificial+Intelligence+%7C+Machine+Learning;Full+Stack+Development+(MERN);Data+Science+%7C+Cloud+Computing;Building+products+that+solve+real+problems." alt="Typing SVG" />
 </a>
 
 <!-- SOCIAL / CONTACT BADGES -->
-<!-- Replace hemadharshini-k-712211301, dharshinik2255@gmail.com, <<PORTFOLIO_URL>>, hemadharshini3 -->
+<!-- Replace <<PORTFOLIO_URL>> once your portfolio is live -->
 <p>
 <a href="https://linkedin.com/in/hemadharshini-k-712211301">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-1B1F4B?style=for-the-badge&logo=linkedin&logoColor=6C63FF" />
 </a>
 <a href="mailto:dharshinik2255@gmail.com">
-  <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Email-05060B?style=for-the-badge&logo=gmail&logoColor=6C63FF" />
 </a>
 <a href="<<PORTFOLIO_URL>>">
-  <img src="https://img.shields.io/badge/Portfolio-145DA0?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  <img src="https://img.shields.io/badge/Portfolio-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=F5F5FA" />
 </a>
-<a href="https://leetcode.com/hemadharshini3">
-  <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" />
+<a href="https://leetcode.com/u/hemadharshini3/">
+  <img src="https://img.shields.io/badge/LeetCode-05060B?style=for-the-badge&logo=leetcode&logoColor=6C63FF" />
 </a>
 </p>
 
-<!-- VISITOR BADGE: replace hemadharshinikk -->
-<img src="https://komarev.com/ghpvc/?username=hemadharshinikk&label=Profile%20Views&color=145DA0&style=flat" />
+<!-- VISITOR BADGE -->
+<img src="https://komarev.com/ghpvc/?username=hemadharshinikk&label=Profile%20Views&color=6C63FF&style=flat" />
 
 </div>
 
@@ -61,23 +62,23 @@ I like turning research-grade ideas into shippable products — from ML models t
 
 **Languages**
 <br/>
-<img src="https://skillicons.dev/icons?i=python,java,c,javascript&theme=light" />
+<img src="https://skillicons.dev/icons?i=python,java,c,javascript" />
 
 **Frontend**
 <br/>
-<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap&theme=light" />
+<img src="https://skillicons.dev/icons?i=html,css,react,bootstrap" />
 
 **Backend & Databases**
 <br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,firebase&theme=light" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,flask,mongodb,firebase" />
 
 **AI / ML & Data**
 <br/>
-<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy&theme=light" />
+<img src="https://skillicons.dev/icons?i=tensorflow,sklearn,pandas,numpy" />
 
 **Tools & Platforms**
 <br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,firebase&theme=light" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,figma,firebase" />
 
 </div>
 
@@ -94,8 +95,8 @@ Full-stack agriculture intelligence platform delivering AI-powered crop recommen
 
 **Stack:** React · Flask · Pandas · Scikit-learn
 
-<!-- Replace hemadharshinikk and <<REPO_NAME>> -->
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<AGRIGENIUS_REPO>>)
+<!-- Replace <<AGRIGENIUS_REPO>> once the repo exists -->
+[![Repo](https://img.shields.io/badge/View_Repository-1B1F4B?style=flat-square&logo=github&logoColor=6C63FF)](https://github.com/hemadharshinikk/<<AGRIGENIUS_REPO>>)
 
 </td>
 <td width="50%" valign="top">
@@ -105,7 +106,8 @@ Portable VOC-based health monitoring system using MQ gas sensors on Raspberry Pi
 
 **Stack:** TensorFlow · Flask · React · Firebase · Raspberry Pi
 
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<AIRA_REPO>>)
+<!-- Replace <<AIRA_REPO>> once the repo exists -->
+[![Repo](https://img.shields.io/badge/View_Repository-1B1F4B?style=flat-square&logo=github&logoColor=6C63FF)](https://github.com/hemadharshinikk/<<AIRA_REPO>>)
 
 </td>
 </tr>
@@ -117,7 +119,8 @@ MERN-based hostel management application with secure JWT authentication, automat
 
 **Stack:** React · Node.js · Express · MongoDB · JWT · Recharts
 
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<HOSTEL_REPO>>)
+<!-- Replace <<HOSTEL_REPO>> once the repo exists -->
+[![Repo](https://img.shields.io/badge/View_Repository-1B1F4B?style=flat-square&logo=github&logoColor=6C63FF)](https://github.com/hemadharshinikk/<<HOSTEL_REPO>>)
 
 </td>
 <td width="50%" valign="top">
@@ -125,7 +128,7 @@ MERN-based hostel management application with secure JWT authentication, automat
 ### ➕ More Projects
 Explore the full body of work — including experiments, coursework builds, and works in progress.
 
-[![Repo](https://img.shields.io/badge/View_All_Repositories-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk?tab=repositories)
+[![Repo](https://img.shields.io/badge/View_All_Repositories-05060B?style=flat-square&logo=github&logoColor=6C63FF)](https://github.com/hemadharshinikk?tab=repositories)
 
 </td>
 </tr>
@@ -135,15 +138,14 @@ Explore the full body of work — including experiments, coursework builds, and 
 
 ## 📊 GitHub Analytics
 
-<!-- Replace hemadharshinikk in every stats link below -->
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hemadharshinikk&show_icons=true&count_private=true&hide_border=true&theme=default&title_color=145DA0&icon_color=145DA0&text_color=1A1A1A&bg_color=FFFFFF" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hemadharshinikk&hide_border=true&theme=default&stroke=145DA0&ring=145DA0&fire=145DA0&currStreakLabel=145DA0" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api?username=hemadharshinikk&show_icons=true&count_private=true&hide_border=true&theme=midnight-purple" width="48%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hemadharshinikk&hide_border=true&theme=midnight-purple" width="48%" />
 
 <br/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemadharshinikk&layout=compact&hide_border=true&theme=default&title_color=145DA0&text_color=1A1A1A&bg_color=FFFFFF" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemadharshinikk&layout=compact&hide_border=true&theme=midnight-purple" width="48%" />
 
 </div>
 
@@ -154,8 +156,7 @@ Explore the full body of work — including experiments, coursework builds, and 
 <br/>
 <div align="center">
 
-<!-- Replace hemadharshinikk -->
-<img src="https://github-profile-trophy.vercel.app/?username=hemadharshinikk&theme=flat&no-frame=true&column=4&margin-w=8&margin-h=8&title=Commits,Stars,PullRequest,Repositories" />
+<img src="https://github-profile-trophy.vercel.app/?username=hemadharshinikk&theme=onedark&no-frame=true&column=4&margin-w=8&margin-h=8&title=Commits,Stars,PullRequest,Repositories" />
 
 </div>
 </details>
@@ -186,21 +187,20 @@ Seeking to grow as a **Software Development Engineer / AI-ML Engineer**, contrib
 
 ## 📬 Let's Connect
 
-<!-- Replace all placeholders -->
 <div align="center">
 
 I'm always open to discussing AI/ML projects, full-stack engineering, or internship opportunities.
 
 <a href="https://linkedin.com/in/hemadharshini-k-712211301">
-  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Connect_on_LinkedIn-1B1F4B?style=for-the-badge&logo=linkedin&logoColor=6C63FF" />
 </a>
 <a href="mailto:dharshinik2255@gmail.com">
-  <img src="https://img.shields.io/badge/Send_an_Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+  <img src="https://img.shields.io/badge/Send_an_Email-05060B?style=for-the-badge&logo=gmail&logoColor=6C63FF" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E9CCA,50:145DA0,100:0A2647&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,50:1B1F4B,100:05060B&height=100&section=footer" width="100%"/>
 
 *Thanks for stopping by — always building, always learning.*
 
