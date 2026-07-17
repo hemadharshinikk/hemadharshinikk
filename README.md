@@ -18,13 +18,19 @@
 </a>
 
 <!-- SOCIAL / CONTACT BADGES -->
-<!-- Replace hemadharshini-k-712211301, dharshinik2255@gmail.com, <<PORTFOLIO_URL>>, <<LEETCODE_USERNAME>> -->
+<!-- Replace hemadharshini-k-712211301, dharshinik2255@gmail.com, <<PORTFOLIO_URL>>, hemadharshini3 -->
 <p>
 <a href="https://linkedin.com/in/hemadharshini-k-712211301">
   <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:dharshinik2255@gmail.com">
   <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+<a href="<<PORTFOLIO_URL>>">
+  <img src="https://img.shields.io/badge/Portfolio-145DA0?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+<a href="https://leetcode.com/hemadharshini3">
+  <img src="https://img.shields.io/badge/LeetCode-000000?style=for-the-badge&logo=leetcode&logoColor=white" />
 </a>
 </p>
 
@@ -89,7 +95,7 @@ Full-stack agriculture intelligence platform delivering AI-powered crop recommen
 **Stack:** React · Flask · Pandas · Scikit-learn
 
 <!-- Replace hemadharshinikk and <<REPO_NAME>> -->
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk?tab=repositories)
+[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<AGRIGENIUS_REPO>>)
 
 </td>
 <td width="50%" valign="top">
@@ -99,7 +105,7 @@ Portable VOC-based health monitoring system using MQ gas sensors on Raspberry Pi
 
 **Stack:** TensorFlow · Flask · React · Firebase · Raspberry Pi
 
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk?tab=repositories)
+[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<AIRA_REPO>>)
 
 </td>
 </tr>
@@ -111,7 +117,7 @@ MERN-based hostel management application with secure JWT authentication, automat
 
 **Stack:** React · Node.js · Express · MongoDB · JWT · Recharts
 
-[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk?tab=repositories)
+[![Repo](https://img.shields.io/badge/View_Repository-0A2647?style=flat-square&logo=github&logoColor=white)](https://github.com/hemadharshinikk/<<HOSTEL_REPO>>)
 
 </td>
 <td width="50%" valign="top">
