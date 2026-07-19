@@ -84,11 +84,7 @@ I like turning research-grade ideas into shippable products — from ML models t
 
 <br/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:EC4899&height=3&width=880" />
-</div>
-
-<br/>
+---
 
 ## 🚀 Featured Projects
 
@@ -153,33 +149,13 @@ A platform helping college students find teammates for hackathons and projects t
 
 <br/>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:2563EB,100:EC4899&height=3&width=880" />
-</div>
-
-<br/>
+---
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=hemadharshinikk&show_icons=true&count_private=true&hide_border=true&theme=radical" width="48%" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=hemadharshinikk&hide_border=true&theme=radical" width="48%" />
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=hemadharshinikk&layout=compact&hide_border=true&theme=radical" width="48%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<sub>Milestones earned from real activity on this profile — commits, stars, and collaboration.</sub>
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=hemadharshinikk&theme=radical&no-frame=true&no-bg=true&row=1&column=6&margin-w=12&margin-h=5&title=Commits,Stars,Repositories,PullRequest,Followers,Experience" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=hemadharshinikk&hide_border=true&theme=radical" width="60%" />
 
 </div>
 
@@ -277,9 +253,9 @@ I'm always open to discussing AI/ML projects, full-stack engineering, or interns
   <img src="https://img.shields.io/badge/Send_an_Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br/><br/>
+<br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EC4899,50:7C3AED,100:2563EB&height=100&section=footer" width="100%"/>
+---
 
 *Thanks for stopping by — always building, always learning.*
 
